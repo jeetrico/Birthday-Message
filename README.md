@@ -46,7 +46,7 @@ The website takes the recipient through a series of animations, messages and sur
 ## 🎬 How The Surprise Works
 
 ```text
-👋 Hey [Name] ❤️
+👋 Hey [now ❤️
         ↓
 💌 Open Your Surprise
         ↓
@@ -90,7 +90,7 @@ script.js
 Find:
 
 ```js
-const RECIPIENT_NAME = "__________";
+const RECIPIENT_NAME = "______now____";
 ```
 
 Change it to the person's name. For example:
@@ -252,6 +252,9 @@ This is a public GitHub repository. Do not upload private photographs that you d
 
 Only upload music that you have permission or a suitable license to redistribute.
 
+<img width="720" height="651" alt="1000145477" src="https://github.com/user-attachments/assets/fd3cad2b-9373-4d80-91ac-b245de41d864" />
+<img width="720" height="651" alt="1000145477" src="https://github.com/user-attachments/assets/8f397851-9cda-442c-994a-2b94467cd151" />
+<img width="720" height="651" alt="1000145477" src="https://github.com/user-attachments/assets/8637315c-4a10-40a1-b20d-30f70a15e8b3" />
 ---
 
 ## 📜 License
